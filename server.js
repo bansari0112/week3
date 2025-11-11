@@ -26,7 +26,7 @@ mongoose.connect(process.env.MONGODB_URL)
         console.error('DB connection error:', err);
         process.exit(1);
     });
-
+// The comment
 // Routes
 app.use('/api/auth', authRoutes);
 
